@@ -1,5 +1,8 @@
 const http = require('http')
-http.createServer((req,res)=>{
+
+const server = http.createServer((req,res)=>{
     res.write('<h1>Hello world!</h1>');
     res.end('hello')
-}).listen(4200);
+})
+
+server.listen(4200);
