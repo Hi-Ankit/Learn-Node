@@ -13,12 +13,12 @@ const users = [
         class:12
     },
     {
-        name:'Karan',
-        age:22,
+        name:'Angel',
+        age:16,
         blood_group:'b+',
-        class:12
+        class:10
     }
-]
+];
 let server = http.createServer((req,res) =>{
     res.setHeader("Content-Type","Application/json")
     res.write(JSON.stringify(users));
